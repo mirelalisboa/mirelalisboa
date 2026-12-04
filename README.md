@@ -1,12 +1,11 @@
 ## Oii! Eu sou a Mirela Lisboa! 👋
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-srcset="https://github.com/DenadaiSenai/DenadaiSenai/blob/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-srcset="https://github.com/DenadaiSenai/DenadaiSenai/blob/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation"
-src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-</picture>
+<!-- Cabeçalho animado em ondas -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Paz%20de%20Cristo!&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fé%20%2B%20Código&descAlignY=60&descSize=20" width="100%"/>
+
+<!-- Texto digitando -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=C9A227&center=true&vCenter=true&width=600&lines=✝️+Católico+de+coração;💻+Dev+em+constante+aprendizado;🙏+Ad+Majorem+Dei+Gloriam;🕊️+Código+com+propósito" alt="Texto animado" />
+</p>
 
 <p align="center">
   <i>"Colossenses 3:23 – E tudo o que fizerdes, fazei-o de todo o coração, como ao Senhor e não aos homens". </i>
