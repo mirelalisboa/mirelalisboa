@@ -1,9 +1,7 @@
 ## Oii! Eu sou a Mirela Lisboa! 👋
 <!-- Cabeçalho animado em ondas -->
 <!-- Banner animado (GIF do vídeo, sem texto) -->
-<p align="center">
-  <img src="banner.gif" alt="Banner animado" width="100%" />
-</p>
+![banner](https://github.com/user-attachments/assets/xxxxxxxx)
 
 <p align="center">
   <i>"Colossenses 3:23 – E tudo o que fizerdes, fazei-o de todo o coração, como ao Senhor e não aos homens". </i>
