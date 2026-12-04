@@ -2,7 +2,7 @@
 <!-- Cabeçalho animado em ondas -->
 <!-- Banner animado (GIF do vídeo, sem texto) -->
 <p align="center">
-  <img src="banner.gif" alt="Adoração ao Santíssimo" width="100%" />
+  <img src="banner.gif" alt="Banner animado" width="100%" />
 </p>
 
 <p align="center">
