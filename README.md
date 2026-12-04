@@ -1,10 +1,8 @@
 ## Oii! Eu sou a Mirela Lisboa! 👋
 <!-- Cabeçalho animado em ondas -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Paz%20de%20Cristo!&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fé%20%2B%20Código&descAlignY=60&descSize=20" width="100%"/>
-
-<!-- Texto digitando -->
+<!-- Banner animado (GIF do vídeo, sem texto) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=C9A227&center=true&vCenter=true&width=600&lines=✝️+Católico+de+coração;💻+Dev+em+constante+aprendizado;🙏+Ad+Majorem+Dei+Gloriam;🕊️+Código+com+propósito" alt="Texto animado" />
+  <img src="banner.gif" alt="Adoração ao Santíssimo" width="100%" />
 </p>
 
 <p align="center">
